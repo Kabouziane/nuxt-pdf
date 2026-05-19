@@ -1,0 +1,16 @@
+{
+  "extends": "./playground/.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "src",
+    "test",
+    "playground",
+    "build.config.ts",
+    "nuxt.config.ts"
+  ]
+}

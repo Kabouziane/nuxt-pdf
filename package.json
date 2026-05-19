@@ -1,0 +1,79 @@
+{
+  "name": "nuxt-pdf",
+  "version": "0.1.0",
+  "description": "Free and open source Nuxt module to view, create, edit and generate PDF documents.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://github.com/Kabouziane/nuxt-pdf#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Kabouziane/nuxt-pdf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kabouziane/nuxt-pdf/issues"
+  },
+  "keywords": [
+    "nuxt",
+    "pdf",
+    "pdfjs",
+    "pdf-lib",
+    "vue",
+    "nitro"
+  ],
+  "sideEffects": [
+    "**/*.vue",
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/module.d.ts",
+      "import": "./dist/module.mjs"
+    },
+    "./runtime": {
+      "types": "./dist/runtime/index.d.ts",
+      "import": "./dist/runtime/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/module.mjs",
+  "types": "./dist/module.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_LICENSES.md",
+    "DOSSIER_TECHNIQUE.md"
+  ],
+  "scripts": {
+    "build": "unbuild",
+    "dev": "nuxi dev playground",
+    "dev:prepare": "nuxi prepare playground",
+    "test": "vitest run",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.4.394"
+  },
+  "peerDependencies": {
+    "nuxt": "^3.12.0 || ^4.0.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@nuxt/kit": "^4.2.0",
+    "@nuxt/schema": "^4.2.0",
+    "@nuxt/test-utils": "^3.19.2",
+    "@types/node": "^25.8.0",
+    "@vue/tsconfig": "^0.7.0",
+    "nuxt": "^4.2.0",
+    "typescript": "^5.9.3",
+    "unbuild": "^3.6.1",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.24",
+    "vue-tsc": "^3.1.5"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}
